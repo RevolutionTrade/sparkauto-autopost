@@ -558,5 +558,53 @@
    "instagram": "6b0ae32cb793a21e71ed67c2",
    "tiktok": "6b0ae32cc6d7f1e7224bdd71"
   }
+ },
+ {
+  "date": "2026-11-29",
+  "slot": 4,
+  "time": "17:00",
+  "mode": "normal",
+  "kind": "static",
+  "template": "liste_barree",
+  "vehicle": "ecran-carplay-android-renault-twingo-2-2007-2014-ecran-hd-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b0c358629c771e720ac39ca",
+   "tiktok": "6b0c35877409e3e862829bc1"
+  }
+ },
+ {
+  "date": "2026-11-29",
+  "slot": 5,
+  "time": "19:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "promo",
+  "vehicle": "ecran-carplay-android-smart-fortwo-451-2007-2015",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b0c358729c771e720ac3b89",
+   "tiktok": "6b0c35883e3c740122b9e0d2"
+  }
+ },
+ {
+  "date": "2026-11-29",
+  "slot": 6,
+  "time": "21:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "voici_julien",
+  "vehicle": "carplay-peugeot-407-2004-2011-ecran-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b0c3588ccd8867028ff41eb",
+   "tiktok": "6b0c358929c771e720ac3c01"
+  }
  }
 ]
