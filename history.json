@@ -606,5 +606,37 @@
    "instagram": "6b0c3588ccd8867028ff41eb",
    "tiktok": "6b0c358929c771e720ac3c01"
   }
+ },
+ {
+  "date": "2026-11-30",
+  "slot": 5,
+  "time": "19:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "n_achetez_pas",
+  "vehicle": "carplay-mercedes-clk-2000-2005",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b0dad48254107416dda80fb",
+   "tiktok": "6b0dad4986c725e82d4849ac"
+  }
+ },
+ {
+  "date": "2026-11-30",
+  "slot": 6,
+  "time": "21:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "promo",
+  "vehicle": "carplay-fiat-punto-2012-2015",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b0dad49935a1cc47edcd51c",
+   "tiktok": "6b0dad4a42dcfbc4029fb935"
+  }
  }
 ]
