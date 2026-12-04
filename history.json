@@ -926,5 +926,101 @@
    "instagram": "6b10fb21f2ff418fa8b046d3",
    "tiktok": "6b10fb21f2ff418fa8b04719"
   }
+ },
+ {
+  "date": "2026-12-04",
+  "slot": 1,
+  "time": "08:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "3_etapes",
+  "vehicle": "ecran-carplay-android-mercedes-glc-x253-2015-2018",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b12588d50a418a6463aa046",
+   "tiktok": "6b12588ea18c5738a01d3593"
+  }
+ },
+ {
+  "date": "2026-12-04",
+  "slot": 2,
+  "time": "11:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "communique",
+  "vehicle": "carplay-peugeot-508-sw-2011-2018-ecran-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b12588e50a418a6463aa099",
+   "tiktok": "6b12588f55e39afb9a4e9785"
+  }
+ },
+ {
+  "date": "2026-12-04",
+  "slot": 3,
+  "time": "13:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "voici_julien",
+  "vehicle": "carplay-renault-clio-4-2012-2016-ecran-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b12588fa18c5738a01d3603",
+   "tiktok": "6b12589050a418a6463aa19e"
+  }
+ },
+ {
+  "date": "2026-12-04",
+  "slot": 4,
+  "time": "17:00",
+  "mode": "normal",
+  "kind": "static",
+  "template": "liste_barree",
+  "vehicle": "carplay-citroen-c4-ds4-2012-2016-ecran-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b125890a18c5738a01d3671",
+   "tiktok": "6b12589150a418a6463aa670"
+  }
+ },
+ {
+  "date": "2026-12-04",
+  "slot": 5,
+  "time": "19:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "n_achetez_pas",
+  "vehicle": "carplay-toyota-aygo-2005-2014-ecran-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b12589155e39afb9a4e983b",
+   "tiktok": "6b1258927081b199b50b3f28"
+  }
+ },
+ {
+  "date": "2026-12-04",
+  "slot": 6,
+  "time": "21:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "6_signes",
+  "vehicle": "carplay-opel-combo-3-2011-2018-ecran-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b12589250a418a6463aa6b6",
+   "tiktok": "6b1258937081b199b50b3f6d"
+  }
  }
 ]
