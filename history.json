@@ -1022,5 +1022,53 @@
    "instagram": "6b12589250a418a6463aa6b6",
    "tiktok": "6b1258937081b199b50b3f6d"
   }
+ },
+ {
+  "date": "2026-12-05",
+  "slot": 4,
+  "time": "17:00",
+  "mode": "normal",
+  "kind": "static",
+  "template": "mise_a_jour",
+  "vehicle": "carplay-citroen-c5-2008-2017-ecran-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b141ffa13cbf22499f79e7d",
+   "tiktok": "6b141ffb2a341611cd656813"
+  }
+ },
+ {
+  "date": "2026-12-05",
+  "slot": 5,
+  "time": "19:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "3_raisons",
+  "vehicle": "carplay-mazda-2-2007-2014-ecran-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b141ffbad82c0e450243418",
+   "tiktok": "6b141ffc2a341611cd6568e0"
+  }
+ },
+ {
+  "date": "2026-12-05",
+  "slot": 6,
+  "time": "21:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "venn",
+  "vehicle": "ecran-carplay-android-seat-ibiza-2016-2017-ecran-hd-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b141ffca0f36ef161e60ad2",
+   "tiktok": "6b141ffda0f36ef161e60b6a"
+  }
  }
 ]
