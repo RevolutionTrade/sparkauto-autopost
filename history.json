@@ -1070,5 +1070,53 @@
    "instagram": "6b141ffca0f36ef161e60ad2",
    "tiktok": "6b141ffda0f36ef161e60b6a"
   }
+ },
+ {
+  "date": "2026-12-06",
+  "slot": 4,
+  "time": "17:00",
+  "mode": "normal",
+  "kind": "static",
+  "template": "affiche",
+  "vehicle": "carplay-ecran-android-bmw-serie-3-f30-2011-2019",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b1571c31835e1e9e95aeb5a",
+   "tiktok": "6b1571c41c202fc1dc96e838"
+  }
+ },
+ {
+  "date": "2026-12-06",
+  "slot": 5,
+  "time": "19:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "c_est_officiel",
+  "vehicle": "ecran-carplay-android-alfa-romeo-spider-939-ecran-hd-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b1571c48f3fff7d720009ab",
+   "tiktok": "6b1571c58f3fff7d720009e3"
+  }
+ },
+ {
+  "date": "2026-12-06",
+  "slot": 6,
+  "time": "21:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "checklist",
+  "vehicle": "carplay-peugeot-207-2006-2015-ecran-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b1571c58f3fff7d72000a39",
+   "tiktok": "6b1571c61c202fc1dc96e948"
+  }
  }
 ]
