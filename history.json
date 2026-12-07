@@ -1118,5 +1118,37 @@
    "instagram": "6b1571c58f3fff7d72000a39",
    "tiktok": "6b1571c61c202fc1dc96e948"
   }
+ },
+ {
+  "date": "2026-12-07",
+  "slot": 5,
+  "time": "19:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "ce_que_vous_ratez",
+  "vehicle": "carplay-renault-clio-3-2005-2014-ecran-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b16e97aab7aa782acb4f34c",
+   "tiktok": "6b16e97b6e5e5c396615b7c1"
+  }
+ },
+ {
+  "date": "2026-12-07",
+  "slot": 6,
+  "time": "21:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "voitures_de",
+  "vehicle": "ecran-carplay-android-alfa-romeo-brera-ecran-hd-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b16e97c6e5e5c396615b803",
+   "tiktok": "6b16e97cb0836c702c09c4ab"
+  }
  }
 ]
