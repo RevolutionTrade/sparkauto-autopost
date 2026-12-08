@@ -1150,5 +1150,101 @@
    "instagram": "6b16e97c6e5e5c396615b803",
    "tiktok": "6b16e97cb0836c702c09c4ab"
   }
+ },
+ {
+  "date": "2026-12-08",
+  "slot": 1,
+  "time": "08:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "probleme_solution",
+  "vehicle": "carplay-renault-megane-3-2008-2015-ecran-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b177229633bd0885ba62827",
+   "tiktok": "6b17722aca111b1e8722e749"
+  }
+ },
+ {
+  "date": "2026-12-08",
+  "slot": 2,
+  "time": "11:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "vrai_match",
+  "vehicle": "carplay-peugeot-308-sw-2007-2015-ecran-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b17722aca111b1e8722e770",
+   "tiktok": "6b17722b8f7a00e624e9496e"
+  }
+ },
+ {
+  "date": "2026-12-08",
+  "slot": 3,
+  "time": "13:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "colis",
+  "vehicle": "ecran-carplay-android-smart-fortwo-451-2007-2015",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b17722bca111b1e8722e7c6",
+   "tiktok": "6b17722c8f7a00e624e94dd6"
+  }
+ },
+ {
+  "date": "2026-12-08",
+  "slot": 4,
+  "time": "17:00",
+  "mode": "normal",
+  "kind": "static",
+  "template": "ticket",
+  "vehicle": "carplay-mercedes-clk-2000-2005",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b17722cca111b1e8722e7fa",
+   "tiktok": "6b17722d2b7208a7613c2116"
+  }
+ },
+ {
+  "date": "2026-12-08",
+  "slot": 5,
+  "time": "19:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "baissez_un_doigt",
+  "vehicle": "carplay-fiat-punto-2012-2015",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b17722db0e92e6cb1b7560c",
+   "tiktok": "6b17722eca111b1e8722e8ca"
+  }
+ },
+ {
+  "date": "2026-12-08",
+  "slot": 6,
+  "time": "21:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "jauge",
+  "vehicle": "carplay-nissan-x-trail-3-2013-2017-ecran-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b17722e2b7208a7613c21b5",
+   "tiktok": "6b17722ffefd84487b364300"
+  }
  }
 ]
