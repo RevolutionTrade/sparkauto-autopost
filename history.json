@@ -1342,5 +1342,101 @@
    "instagram": "6b189aa0c3b2b8bca201ba2d",
    "tiktok": "6b189aa1db94c08c06d52308"
   }
+ },
+ {
+  "date": "2026-12-10",
+  "slot": 1,
+  "time": "08:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "voici_julien",
+  "vehicle": "carplay-peugeot-208-2012-2018-ecran-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b19e710e63d8e6a1bcbf53a",
+   "tiktok": "6b19e71198a36609c6cb9a5c"
+  }
+ },
+ {
+  "date": "2026-12-10",
+  "slot": 2,
+  "time": "11:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "n_achetez_pas",
+  "vehicle": "carplay-renault-clio-2-2000-2012",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b19e71198a36609c6cb9a5d",
+   "tiktok": "6b19e712ffb6fd582ec448c4"
+  }
+ },
+ {
+  "date": "2026-12-10",
+  "slot": 3,
+  "time": "13:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "3_etapes",
+  "vehicle": "carplay-citroen-c3-ds3-2010-2016-ecran-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b19e712ffb6fd582ec448c6",
+   "tiktok": "6b19e713e63d8e6a1bcbf567"
+  }
+ },
+ {
+  "date": "2026-12-10",
+  "slot": 4,
+  "time": "17:00",
+  "mode": "normal",
+  "kind": "static",
+  "template": "venn",
+  "vehicle": "ecran-carplay-android-audi-q5-2009-2017-ecran-hd-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b19e713d456f1c6e62c272c",
+   "tiktok": "6b19e713ffb6fd582ec448ce"
+  }
+ },
+ {
+  "date": "2026-12-10",
+  "slot": 5,
+  "time": "19:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "mise_a_jour",
+  "vehicle": "ecran-carplay-android-mercedes-cla-c117-x117-2013-2019",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b19e714ffb6fd582ec448cf",
+   "tiktok": "6b19e714e63d8e6a1bcbf56f"
+  }
+ },
+ {
+  "date": "2026-12-10",
+  "slot": 6,
+  "time": "21:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "3_raisons",
+  "vehicle": "carplay-mini-cooper-f56-2015-2019",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b19e714d456f1c6e62c2735",
+   "tiktok": "6b19e715d456f1c6e62c277d"
+  }
  }
 ]
