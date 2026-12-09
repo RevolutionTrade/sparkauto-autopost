@@ -1246,5 +1246,101 @@
    "instagram": "6b17722e2b7208a7613c21b5",
    "tiktok": "6b17722ffefd84487b364300"
   }
+ },
+ {
+  "date": "2026-12-09",
+  "slot": 1,
+  "time": "08:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "commandez_obtenez",
+  "vehicle": "carplay-peugeot-407-2004-2011-ecran-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b189a94c3b2b8bca201aaf6",
+   "tiktok": "6b189a9aa02a31f15ad24892"
+  }
+ },
+ {
+  "date": "2026-12-09",
+  "slot": 2,
+  "time": "11:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "feu_rouge",
+  "vehicle": "ecran-carplay-android-renault-twingo-2-2007-2014-ecran-hd-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b189a9bdb94c08c06d51910",
+   "tiktok": "6b189a9cdb94c08c06d51d54"
+  }
+ },
+ {
+  "date": "2026-12-09",
+  "slot": 3,
+  "time": "13:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "fausse_vs_vraie",
+  "vehicle": "carplay-mercedes-vito-viano-2006-2014",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b189a9d545de43913972556",
+   "tiktok": "6b189a9d545de439139725ab"
+  }
+ },
+ {
+  "date": "2026-12-09",
+  "slot": 4,
+  "time": "17:00",
+  "mode": "normal",
+  "kind": "static",
+  "template": "liste_barree",
+  "vehicle": "ecran-carplay-android-audi-a6-2011-2018-ecran-hd-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b189a9ec3b2b8bca201b8aa",
+   "tiktok": "6b189a9fa02a31f15ad24ffe"
+  }
+ },
+ {
+  "date": "2026-12-09",
+  "slot": 5,
+  "time": "19:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "communique",
+  "vehicle": "carplay-opel-astra-h-2005-2014-ecran-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b189a9f545de4391397268d",
+   "tiktok": "6b189aa0c3b2b8bca201b9ca"
+  }
+ },
+ {
+  "date": "2026-12-09",
+  "slot": 6,
+  "time": "21:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "6_signes",
+  "vehicle": "carplay-nissan-juke-2010-2014-ecran-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b189aa0c3b2b8bca201ba2d",
+   "tiktok": "6b189aa1db94c08c06d52308"
+  }
  }
 ]
