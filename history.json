@@ -1534,5 +1534,101 @@
    "instagram": "6b1b5839ac1d802c2be725ce",
    "tiktok": "6b1b58399b8eb9c2dd0a0e09"
   }
+ },
+ {
+  "date": "2026-12-12",
+  "slot": 1,
+  "time": "08:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "vrai_match",
+  "vehicle": "carplay-peugeot-107-2005-2014-ecran-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b1c85ec6424bceeb2e6d1d6",
+   "tiktok": "6b1c85edeb81417f37dad62a"
+  }
+ },
+ {
+  "date": "2026-12-12",
+  "slot": 2,
+  "time": "11:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "colis",
+  "vehicle": "ecran-carplay-android-audi-q7-2005-2015-ecran-hd-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b1c85edeb81417f37dad62b",
+   "tiktok": "6b1c85ee22c25a30de452b70"
+  }
+ },
+ {
+  "date": "2026-12-12",
+  "slot": 3,
+  "time": "13:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "jauge",
+  "vehicle": "carplay-renault-clio-4-2012-2016-ecran-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b1c85ee6424bceeb2e6d1f1",
+   "tiktok": "6b1c85ef669944ad5fa21242"
+  }
+ },
+ {
+  "date": "2026-12-12",
+  "slot": 4,
+  "time": "17:00",
+  "mode": "normal",
+  "kind": "static",
+  "template": "baissez_un_doigt",
+  "vehicle": "carplay-toyota-aygo-2005-2014-ecran-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b1c85f0e4127730e12cb833",
+   "tiktok": "6b1c85f0669944ad5fa212fa"
+  }
+ },
+ {
+  "date": "2026-12-12",
+  "slot": 5,
+  "time": "19:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "probleme_solution",
+  "vehicle": "carplay-citroen-c4-ds4-2012-2016-ecran-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b1c85f1669944ad5fa21304",
+   "tiktok": "6b1c85f2e4127730e12cba28"
+  }
+ },
+ {
+  "date": "2026-12-12",
+  "slot": 6,
+  "time": "21:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "feu_rouge",
+  "vehicle": "ecran-carplay-android-mercedes-glc-x253-2015-2018",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b1c85f2eb81417f37dad69a",
+   "tiktok": "6b1c85f322c25a30de452b79"
+  }
  }
 ]
