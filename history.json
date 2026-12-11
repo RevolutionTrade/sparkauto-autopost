@@ -1438,5 +1438,101 @@
    "instagram": "6b19e714d456f1c6e62c2735",
    "tiktok": "6b19e715d456f1c6e62c277d"
   }
+ },
+ {
+  "date": "2026-12-11",
+  "slot": 1,
+  "time": "08:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "checklist",
+  "vehicle": "carplay-renault-kangoo-2011-2018",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b1b58349b8eb9c2dd0a0de8",
+   "tiktok": "6b1b5835898034b4522bf3b9"
+  }
+ },
+ {
+  "date": "2026-12-11",
+  "slot": 2,
+  "time": "11:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "c_est_officiel",
+  "vehicle": "carplay-toyota-yaris-3-2012-2017-ecran-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b1b58359b8eb9c2dd0a0dea",
+   "tiktok": "6b1b58368c76380bdda3b78f"
+  }
+ },
+ {
+  "date": "2026-12-11",
+  "slot": 3,
+  "time": "13:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "affiche",
+  "vehicle": "carplay-peugeot-2008-2012-2018-ecran-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b1b5836ac1d802c2be723d7",
+   "tiktok": "6b1b5837898034b4522bf3c2"
+  }
+ },
+ {
+  "date": "2026-12-11",
+  "slot": 4,
+  "time": "17:00",
+  "mode": "normal",
+  "kind": "static",
+  "template": "ce_que_vous_ratez",
+  "vehicle": "carplay-dacia-sandero-2014-2019-ecran-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b1b5837898034b4522bf3c4",
+   "tiktok": "6b1b5837a8083ebd216074c2"
+  }
+ },
+ {
+  "date": "2026-12-11",
+  "slot": 5,
+  "time": "19:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "voitures_de",
+  "vehicle": "carplay-mercedes-sprinter-2006-2012",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b1b5838a8083ebd216074c3",
+   "tiktok": "6b1b5838898034b4522bf3c6"
+  }
+ },
+ {
+  "date": "2026-12-11",
+  "slot": 6,
+  "time": "21:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "ticket",
+  "vehicle": "carplay-opel-combo-3-2011-2018-ecran-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b1b5839ac1d802c2be725ce",
+   "tiktok": "6b1b58399b8eb9c2dd0a0e09"
+  }
  }
 ]
