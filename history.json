@@ -1630,5 +1630,101 @@
    "instagram": "6b1c85f2eb81417f37dad69a",
    "tiktok": "6b1c85f322c25a30de452b79"
   }
+ },
+ {
+  "date": "2026-12-13",
+  "slot": 1,
+  "time": "08:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "commandez_obtenez",
+  "vehicle": "carplay-peugeot-508-sw-2011-2018-ecran-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b1de6f7bee0e9daaeae2a83",
+   "tiktok": "6b1de6f82efac0defce85c88"
+  }
+ },
+ {
+  "date": "2026-12-13",
+  "slot": 2,
+  "time": "11:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "liste_barree",
+  "vehicle": "carplay-mazda-2-2007-2014-ecran-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b1de6f8bee0e9daaeae2b39",
+   "tiktok": "6b1de6f9cc218f1d977590a8"
+  }
+ },
+ {
+  "date": "2026-12-13",
+  "slot": 3,
+  "time": "13:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "6_signes",
+  "vehicle": "carplay-citroen-c5-2008-2017-ecran-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b1de6f9bee0e9daaeae2b3a",
+   "tiktok": "6b1de6facc218f1d977590b1"
+  }
+ },
+ {
+  "date": "2026-12-13",
+  "slot": 4,
+  "time": "17:00",
+  "mode": "normal",
+  "kind": "static",
+  "template": "fausse_vs_vraie",
+  "vehicle": "ecran-carplay-android-seat-ibiza-2016-2017-ecran-hd-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b1de6facc218f1d977590b2",
+   "tiktok": "6b1de6fa4e5641fbcc909c50"
+  }
+ },
+ {
+  "date": "2026-12-13",
+  "slot": 5,
+  "time": "19:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "communique",
+  "vehicle": "carplay-ecran-android-bmw-serie-3-f30-2011-2019",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b1de6fb74fb133409215958",
+   "tiktok": "6b1de6fb576400542848e1b0"
+  }
+ },
+ {
+  "date": "2026-12-13",
+  "slot": 6,
+  "time": "21:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "n_achetez_pas",
+  "vehicle": "ecran-carplay-android-alfa-romeo-spider-939-ecran-hd-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b1de6fb74fb1334092159ea",
+   "tiktok": "6b1de6fc2efac0defce85d19"
+  }
  }
 ]
