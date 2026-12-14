@@ -1726,5 +1726,101 @@
    "instagram": "6b1de6fb74fb1334092159ea",
    "tiktok": "6b1de6fc2efac0defce85d19"
   }
+ },
+ {
+  "date": "2026-12-14",
+  "slot": 1,
+  "time": "08:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "3_etapes",
+  "vehicle": "carplay-peugeot-207-2006-2015-ecran-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b1f3267409ff957989ec02e",
+   "tiktok": "6b1f3267bee0e9daae0f6ed2"
+  }
+ },
+ {
+  "date": "2026-12-14",
+  "slot": 2,
+  "time": "11:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "3_raisons",
+  "vehicle": "ecran-carplay-android-alfa-romeo-brera-ecran-hd-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b1f3268bee0e9daae0f6edb",
+   "tiktok": "6b1f32684e5641fbccf2303b"
+  }
+ },
+ {
+  "date": "2026-12-14",
+  "slot": 3,
+  "time": "13:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "voici_julien",
+  "vehicle": "carplay-renault-clio-3-2005-2014-ecran-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b1f3269409ff957989ec041",
+   "tiktok": "6b1f3269bee0e9daae0f6ef2"
+  }
+ },
+ {
+  "date": "2026-12-14",
+  "slot": 4,
+  "time": "17:00",
+  "mode": "normal",
+  "kind": "static",
+  "template": "venn",
+  "vehicle": "carplay-nissan-x-trail-3-2013-2017-ecran-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b1f3269409ff957989ec046",
+   "tiktok": "6b1f326acc218f1d97d6ea24"
+  }
+ },
+ {
+  "date": "2026-12-14",
+  "slot": 5,
+  "time": "19:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "mise_a_jour",
+  "vehicle": "carplay-mercedes-clk-2000-2005",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b1f326a5f81751efe393c89",
+   "tiktok": "6b1f326b4e5641fbccf2306b"
+  }
+ },
+ {
+  "date": "2026-12-14",
+  "slot": 6,
+  "time": "21:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "checklist",
+  "vehicle": "ecran-carplay-android-smart-fortwo-451-2007-2015",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b1f326bcc218f1d97d6ea35",
+   "tiktok": "6b1f326cbee0e9daae0f6efd"
+  }
  }
 ]
