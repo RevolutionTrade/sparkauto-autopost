@@ -1822,5 +1822,101 @@
    "instagram": "6b1f326bcc218f1d97d6ea35",
    "tiktok": "6b1f326cbee0e9daae0f6efd"
   }
+ },
+ {
+  "date": "2026-12-15",
+  "slot": 1,
+  "time": "08:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "ticket",
+  "vehicle": "carplay-renault-megane-3-2008-2015-ecran-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b20987fac21d036a8cdcc63",
+   "tiktok": "6b20988048a3319c550da758"
+  }
+ },
+ {
+  "date": "2026-12-15",
+  "slot": 2,
+  "time": "11:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "affiche",
+  "vehicle": "carplay-fiat-punto-2012-2015",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b2098808f61f5c2da4583bb",
+   "tiktok": "6b209881f00666398b9cabef"
+  }
+ },
+ {
+  "date": "2026-12-15",
+  "slot": 3,
+  "time": "13:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "voitures_de",
+  "vehicle": "carplay-peugeot-308-sw-2007-2015-ecran-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b20988148a3319c550da75a",
+   "tiktok": "6b209882cc96372284409a4a"
+  }
+ },
+ {
+  "date": "2026-12-15",
+  "slot": 4,
+  "time": "17:00",
+  "mode": "normal",
+  "kind": "static",
+  "template": "c_est_officiel",
+  "vehicle": "carplay-opel-astra-h-2005-2014-ecran-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b209882f00666398b9cad11",
+   "tiktok": "6b20988348a3319c550dad22"
+  }
+ },
+ {
+  "date": "2026-12-15",
+  "slot": 5,
+  "time": "19:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "ce_que_vous_ratez",
+  "vehicle": "ecran-carplay-android-audi-a6-2011-2018-ecran-hd-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b209883f00666398b9cadfc",
+   "tiktok": "6b209884cc96372284409a4d"
+  }
+ },
+ {
+  "date": "2026-12-15",
+  "slot": 6,
+  "time": "21:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "jauge",
+  "vehicle": "carplay-mercedes-vito-viano-2006-2014",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b209884cc96372284409a4e",
+   "tiktok": "6b20988548a3319c550dad25"
+  }
  }
 ]
