@@ -1918,5 +1918,101 @@
    "instagram": "6b209884cc96372284409a4e",
    "tiktok": "6b20988548a3319c550dad25"
   }
+ },
+ {
+  "date": "2026-12-16",
+  "slot": 1,
+  "time": "08:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "colis",
+  "vehicle": "carplay-peugeot-407-2004-2011-ecran-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b21e7daff6a6920645fc421",
+   "tiktok": "6b21e7da15fab30c3c49a001"
+  }
+ },
+ {
+  "date": "2026-12-16",
+  "slot": 2,
+  "time": "11:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "feu_rouge",
+  "vehicle": "carplay-nissan-juke-2010-2014-ecran-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b21e7db5737ad86445a4cfb",
+   "tiktok": "6b21e7db8e9c89beb3a767cb"
+  }
+ },
+ {
+  "date": "2026-12-16",
+  "slot": 3,
+  "time": "13:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "probleme_solution",
+  "vehicle": "ecran-carplay-android-renault-twingo-2-2007-2014-ecran-hd-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b21e7dc3bd148c2c99e7991",
+   "tiktok": "6b21e7dcff6a6920645fc438"
+  }
+ },
+ {
+  "date": "2026-12-16",
+  "slot": 4,
+  "time": "17:00",
+  "mode": "normal",
+  "kind": "static",
+  "template": "vrai_match",
+  "vehicle": "ecran-carplay-android-mercedes-cla-c117-x117-2013-2019",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b21e7dd3bd148c2c99e7993",
+   "tiktok": "6b21e7dd3bd148c2c99e7994"
+  }
+ },
+ {
+  "date": "2026-12-16",
+  "slot": 5,
+  "time": "19:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "baissez_un_doigt",
+  "vehicle": "carplay-citroen-c3-ds3-2010-2016-ecran-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b21e7de3bd148c2c99e7995",
+   "tiktok": "6b21e7de3bd148c2c99e7996"
+  }
+ },
+ {
+  "date": "2026-12-16",
+  "slot": 6,
+  "time": "21:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "commandez_obtenez",
+  "vehicle": "ecran-carplay-android-audi-q5-2009-2017-ecran-hd-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b21e7df3926306790334def",
+   "tiktok": "6b21e7df3926306790334df2"
+  }
  }
 ]
