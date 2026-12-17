@@ -2014,5 +2014,69 @@
    "instagram": "6b21e7df3926306790334def",
    "tiktok": "6b21e7df3926306790334df2"
   }
+ },
+ {
+  "date": "2026-12-17",
+  "slot": 3,
+  "time": "13:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "fausse_vs_vraie",
+  "vehicle": "carplay-peugeot-208-2012-2018-ecran-tactile-sans-fil",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b23cbaedb27d2eb87f7c22b",
+   "tiktok": "6b23cbaf8fde0c19420b713f"
+  }
+ },
+ {
+  "date": "2026-12-17",
+  "slot": 4,
+  "time": "17:00",
+  "mode": "normal",
+  "kind": "static",
+  "template": "communique",
+  "vehicle": "carplay-mini-cooper-f56-2015-2019",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b23cbafa74c78c078858333",
+   "tiktok": "6b23cbb0a74c78c078858349"
+  }
+ },
+ {
+  "date": "2026-12-17",
+  "slot": 5,
+  "time": "19:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "6_signes",
+  "vehicle": "carplay-renault-clio-2-2000-2012",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b23cbb08fde0c19420b72fe",
+   "tiktok": "6b23cbb14e080d02477926ca"
+  }
+ },
+ {
+  "date": "2026-12-17",
+  "slot": 6,
+  "time": "21:30",
+  "mode": "normal",
+  "kind": "static",
+  "template": "n_achetez_pas",
+  "vehicle": "carplay-mercedes-sprinter-2006-2012",
+  "status": "non évalué",
+  "reason": "évaluateur IA indisponible : contrôles automatiques seulement",
+  "score": null,
+  "posts": {
+   "instagram": "6b23cbb14e080d02477926cb",
+   "tiktok": "6b23cbb2a74c78c07885850e"
+  }
  }
 ]
